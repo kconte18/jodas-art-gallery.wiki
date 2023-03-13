@@ -1,6 +1,6 @@
 # interface ArtWork
 {  
-  id: string,  
+ \t id: string,  
   artist: string,  
   type: ArtType,  
   mainPicture: string,  
