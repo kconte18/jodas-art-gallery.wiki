@@ -4,7 +4,7 @@
   artist: string,
   type: ArtType,
   mainPicture: string,
-  pictures: List<string>
+  pictures: string[]
 }
 
 # enum ArtType
