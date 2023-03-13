@@ -1,10 +1,10 @@
 # interface ArtWork
-{
-  id: string,
-  artist: string,
-  type: ArtType,
-  mainPicture: string,
-  pictures: string[]
+{  
+  id: string,  
+  artist: string,  
+  type: ArtType,  
+  mainPicture: string,  
+  pictures: string[]  
 }
 
 # enum ArtType
