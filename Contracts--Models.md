@@ -1,6 +1,6 @@
 # interface ArtWork
 {  
- \t id: string,  
+  id: string,  
   artist: string,  
   type: ArtType,  
   mainPicture: string,  
@@ -8,10 +8,10 @@
 }
 
 # enum ArtType
-{
-  Print = "PRINT",
-  Painting = "PAINTING",
-  Other = "OTHER"
+{  
+  Print = "PRINT",  
+  Painting = "PAINTING",  
+  Other = "OTHER"  
 }
 
 # 
